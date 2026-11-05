@@ -8,9 +8,9 @@ layout: page
 
 <img src="/2024_Vanderbilt_cropped_2.jpeg" alt="Siddharth" style="max-width:262px;max-height:250px">
 
-Hi! I am Siddharth Chandak. I recently completed my Ph.D. in Electrical Engineering at Stanford University and will be joining Apple as a Machine Learning Engineer.
+Hi! I am Siddharth Chandak, a Machine Learning Engineer on the Search and Knowledge Platforms team at Apple.
 
-During my Ph.D., I was advised by [Prof. Nick Bambos](https://profiles.stanford.edu/nicholas-bambos) and was fortunate to collaborate with [Prof. Vivek S. Borkar](https://www.ee.iitb.ac.in/web/people/vivek-shripad-borkar/) from IIT Bombay and [Prof. Ilai Bistritz](https://sites.google.com/view/ilaibistritz/) from Tel Aviv University. Prior to this, I completed my B.Tech. in Electrical Engineering from IIT Bombay (India) in 2021, winning the President of India Gold Medal. 
+I completed my Ph.D. in Electrical Engineering at Stanford University in 2026, where I was advised by [Prof. Nick Bambos](https://profiles.stanford.edu/nicholas-bambos) and was fortunate to collaborate with [Prof. Vivek S. Borkar](https://www.ee.iitb.ac.in/web/people/vivek-shripad-borkar/) from IIT Bombay and [Prof. Ilai Bistritz](https://sites.google.com/view/ilaibistritz/) from Tel Aviv University. Prior to this, I completed my B.Tech. in Electrical Engineering from IIT Bombay (India) in 2021, winning the President of India Gold Medal. 
 
 ### Research Interests  
 My Ph.D. focused on the two areas below. I remain interested in these areas and continue to pursue them as an independent researcher together with my collaborators.

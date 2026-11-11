@@ -99,6 +99,18 @@
 
     - subheading: Finite-Time Guarantees
 
+    - title: "Optimal Last-Iterate Bounds for Nonexpansive Stochastic Approximation"
+      authors: R. Tamizholi, S. Chandak, and R. Singh
+      venue: Preprint
+      links:
+        arXiv: https://arxiv.org/abs/2611.13846
+
+    - title: "O(1/n) Convergence Rate for RVI Q-Learning"
+      authors: A. Kar, S. Chandak, R. Singh, and S. Bhatnagar
+      venue: Preprint
+      links:
+        arXiv: https://arxiv.org/abs/2611.07676
+
     - title: "Concentration and Mean-Square Bounds for Contractive Stochastic Approximation: A Unified Elementary Approach"
       authors: S. Chandak
       venue: Submitted to Mathematics of Control, Signals, and Systems

@@ -20,9 +20,10 @@
   papers:
     - title: "Last-Iterate Guarantees for Learning in Co-coercive Games"
       authors: S. Chandak, R. Tamizholi and N. Bambos
-      venue: IEEE Conference on Decision and Control (CDC), 2026, to be presented
+      venue: IEEE Conference on Decision and Control (CDC), 2026
       links:
         arXiv: https://arxiv.org/abs/2604.19065
+        slides: Slides/Cocoercive_CDC_2026.pdf
 
     - title: "Choose Your Battles: Distributed Learning Over Multiple Tug of War Games"
       authors: S. Chandak, I. Bistritz and N. Bambos
@@ -99,9 +100,15 @@
 
     - subheading: Finite-Time Guarantees
 
+    - title: "Minimax Convergence Rates for Synchronous RVI Q-learning in Weakly Communicating MDPs"
+      authors: A. Kar, S. Chandak, R. Singh, and S. Bhatnagar
+      venue: Submitted to SIAM Journal on Control and Optimization
+      links:
+        arXiv: https://arxiv.org/abs/2612.38720
+
     - title: "Optimal Last-Iterate Bounds for Nonexpansive Stochastic Approximation"
       authors: R. Tamizholi, S. Chandak, and R. Singh
-      venue: Preprint
+      venue: Submitted to SIAM Journal on Optimization
       links:
         arXiv: https://arxiv.org/abs/2611.13846
 

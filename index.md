@@ -17,7 +17,7 @@ My Ph.D. focused on the two areas below. I remain interested in these areas and 
 
 **Multi-Agent Learning and Control:** My research focuses on multi-agent systems and games, with an emphasis on developing algorithms for distributed learning of equilibria for unknown systems. I also study problems in game control, where the aim is to steer players toward equilibria that satisfy both the local and global objectives.  
 
-**Stochastic Approximation and Reinforcement Learning:** I am interested in developing new frameworks for  stochastic approximation schemes which enable the design and analysis of algorithms in optimization and reinforcement learning. In addition, I work on obtaining tighter finite-time guarantees for reinforcement learning algorithms.  
+**Stochastic Approximation:** I am interested in developing new frameworks for stochastic approximation schemes which enable the design and analysis of iterative algorithms. In addition, I work on obtaining tight finite-time guarantees for iterative algorithms.  
 
 ### Teaching  
 Teaching and mentorship were an important part of my Ph.D. I served as the instructor for ENGR 76 (Information Science and Engineering) at Stanford in Winter 2026. This course introduces undergraduate students to the fundamental principles underlying modern information and communication systems, including source coding, frequency-domain representations, and error-correcting codes. Check out the [course materials I developed](Teaching/ENGR76_Winter_2026/ENGR76_2026).
